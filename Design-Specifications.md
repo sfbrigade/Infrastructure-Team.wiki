@@ -21,8 +21,8 @@ Colors :
 ---
 
 Fonts :
-* headers : Oswald.
-* nav bar, logo, body : Quattrocento.
+* headers : [Oswald](https://www.google.com/fonts/specimen/Oswald).
+* nav bar, logo, body : [Quattrocento](https://www.google.com/fonts/specimen/Quattrocento).
 
 Usage :
 * body, nav bar = 18px.
