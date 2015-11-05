@@ -7,7 +7,7 @@ Logo :
 
 Usage :
 * Logo can be used with or without text.
-* Text will always be in the Quattorcento font.
+* Text will always be in the Quattrocento font.
 * Logo can be used as a link to the Code for San Francisco website, but not to anything else.
 
 ---
