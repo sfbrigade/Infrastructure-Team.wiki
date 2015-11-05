@@ -29,4 +29,5 @@ Usage :
 * jumbotron = 65px.
 * h1 = 36px.
 * lead = 21px.
+
 These are also defined in style.css.
