@@ -35,10 +35,7 @@ Enable the project and core teams to acheive their goals through the use of tool
 * Average time contact is left unresponded to
 
 
-**Below is previous working document**
-
-# V2MOM
-## v2.0.0-alpha - work in progress
+### Below is previous working document
 
 *Add notes as a sub-list-item and add your name (jimmy rigging comment threads)*
 
