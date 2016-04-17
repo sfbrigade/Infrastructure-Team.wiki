@@ -1,3 +1,42 @@
+# V2MOM v2 Draft
+
+## Vision
+
+Enable the project and core teams to acheive their goals through the use of tools and resources.
+
+## Values
+
+* Quality: Lead by example; build quality projects
+* Accessibility: Ensure that projects we support are accessible
+* Transparency: Develop in the open
+* Impact: Build with, not for
+
+## Methods
+
+* Brigadehub -- will support initiatives within the brigade such as:
+  * Making it easy for non-developers to contribute
+  * Making projects more discoverable (along with metadata)
+* Catalog existing donated resources; obtain new
+* Be responsive in Slack, Github, and via Email
+* Build and support tools/microservices to support brigade initiatives
+
+## Obstacles
+
+* Accessibility tooling is a little sparse
+* Lack of user research experience
+* Identifying brigade needs
+
+## Measures
+
+* Launch of brigadehub
+* Adoption of tools within and outside of the brigade
+* Accesibility audits of tools
+* User research of tools/microservices
+* Average time contact is left unresponded to
+
+
+**Below is previous working document**
+
 # V2MOM
 ## v2.0.0-alpha - work in progress
 
