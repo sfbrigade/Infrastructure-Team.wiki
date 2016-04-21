@@ -2,23 +2,26 @@
 
 ## Vision
 
-Enable the project and core teams to acheive their goals through the use of tools and resources.
+Enable the project and core teams to achieve their goals through the use of technological tools and resources.
 
 ## Values
 
 * Quality: Lead by example; build quality projects
 * Accessibility: Ensure that projects we support are accessible
 * Transparency: Develop in the open
-* Impact: Build with, not for
+* Impact within the brigade: Build with, not for
+* Responsiveness: Be available
 
 ## Methods
 
 * Brigadehub -- will support initiatives within the brigade such as:
   * Making it easy for non-developers to contribute
   * Making projects more discoverable (along with metadata)
+  * Marketing / landing page for brigade
 * Catalog existing donated resources; obtain new
 * Be responsive in Slack, Github, and via Email
 * Build and support tools/microservices to support brigade initiatives
+* Reach out to and utilize user research guild for projects (particularly Brigadehub)
 
 ## Obstacles
 
@@ -28,12 +31,12 @@ Enable the project and core teams to acheive their goals through the use of tool
 
 ## Measures
 
-* Launch of brigadehub
+* Continued development of brigadehub; beta launch this summer
 * Adoption of tools within and outside of the brigade
-* Accesibility audits of tools
-* User research of tools/microservices
-* Average time contact is left unresponded to
-
+  * Also Github stats such as stars and forks
+* Accessibility audits of tools
+* Documented user research of tools/microservices
+* Creation of infrastructure project spec (guidelines) for existing and new projects under the Infrastructure umbrella
 
 ### Below is previous working document
 
